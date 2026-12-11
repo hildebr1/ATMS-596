@@ -1,0 +1,20 @@
+# Ignore all files by default
+*
+
+# Allow Git to look inside subdirectories
+!*/
+
+# Track Jupyter notebooks
+!*.ipynb
+
+# Ignore ERA5 notebooks
+*ERA5.ipynb
+
+# Track the .gitignore file itself
+!.gitignore
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Preserve original exclusion
+/TEMPLATE
